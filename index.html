@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vOx Juris - Inteligência Jurídica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              neutral: {
+                50: '#fafafa',
+                100: '#f5f5f5',
+                200: '#e5e5e5',
+                300: '#d4d4d4',
+                400: '#a3a3a3',
+                500: '#737373',
+                600: '#525252',
+                700: '#404040',
+                800: '#262626',
+                900: '#171717',
+                950: '#0a0a0a',
+              },
+              primary: {
+                DEFAULT: '#000000',
+                foreground: '#ffffff',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              serif: ['Merriweather', 'serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Preload PDF.js worker -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudio.google.com/react@^19.2.0/",
+    "react": "https://aistudio.google.com/react@^19.2.0",
+    "react-dom/": "https://aistudio.google.com/react-dom@^19.2.0/",
+    "react-dom": "https://aistudio.google.com/react-dom@^19.2.0",
+    "lucide-react": "https://aistudio.google.com/lucide-react@^0.555.0",
+    "@google/genai": "https://aistudio.google.com/@google/genai@^1.30.0",
+    "idb": "https://aistudio.google.com/idb@^8.0.3",
+    "pdfjs-dist": "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/+esm",
+    "jspdf": "https://cdn.jsdelivr.net/npm/jspdf@2.5.1/+esm",
+    "tesseract.js": "https://cdn.jsdelivr.net/npm/tesseract.js@5.1.0/+esm"
+  }
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+  <body class="bg-white text-neutral-900 antialiased h-screen overflow-hidden font-sans selection:bg-neutral-200 selection:text-black">
+    <div id="root" class="h-full"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
